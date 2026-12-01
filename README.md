@@ -365,6 +365,9 @@ int main(int argc, char **argv)
 ```
 
 ## OUTPUT:
+<img width="1163" height="255" alt="image" src="https://github.com/user-attachments/assets/f1aa912d-e9f9-420d-bc00-812489c8926c" />
+
+<img width="1162" height="277" alt="image" src="https://github.com/user-attachments/assets/830cf1eb-8fac-45a8-9b6d-85f6dec58b14" />
 
 ## RESULT:
-Thus the program has been executed by using unified memory. It is observed that removing memset function has given less/more_______________time.
+Thus the program has been executed by using unified memory. It is observed that removing memset function has given more execution (0.000872 sec vs 0.000814 sec) time.
